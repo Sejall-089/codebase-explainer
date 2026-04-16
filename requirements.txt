@@ -1,0 +1,6 @@
+PyGithub
+python-dotenv
+sentence-transformers
+psycopg[binary]
+pgvector
+groq
